@@ -50,7 +50,6 @@ dev = [{ include-group = "tests" }, "cogapp", "pre-commit"]
 
 
 [project.urls]
-Tidelift = "https://tidelift.com/?utm_source=lifter&utm_medium=referral&utm_campaign=hynek"
 Changelog = "https://github.com/hynek/argon2-cffi-bindings/blob/main/CHANGELOG.md"
 GitHub = "https://github.com/hynek/argon2-cffi-bindings"
 Funding = "https://github.com/sponsors/hynek"
